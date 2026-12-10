@@ -5,7 +5,7 @@
     "dev:client": "pnpm --filter client dev",
     "dev:client-old": "pnpm --filter client_old start",
     "dev:api": "pnpm --filter api start",
-    "dev": "run-p dev:client-old dev:client dev:api",
+    "dev": "run-p dev:client-old dev:client dev:client dev:api",
     "build": "pnpm -r build",
     "build:client": "pnpm --filter client build",
     "build:client-old": "pnpm --filter client_old build"
