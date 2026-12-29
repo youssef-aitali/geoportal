@@ -3,7 +3,6 @@
   "private": true,
   "scripts": {
     "dev:client": "pnpm --filter client dev",
-    "dev:client-old": "pnpm --filter client_old start",
     "dev:api": "pnpm --filter api start",
     "dev": "run-p dev:client dev:client dev:api",
     "build": "pnpm -r build",
