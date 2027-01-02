@@ -1,0 +1,16 @@
+.info-container {
+  background-color: #dcc1a1;
+  overflow-y: auto;
+}
+
+.info-header {
+  background-color: #fcead4;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.layers-closing:hover {
+  cursor: pointer;
+}

@@ -1,0 +1,19 @@
+@font-face {
+  font-family: DINNextLTPro-Condensed;
+  src: url(./assets/fonts/dinnextltpro-condensed.woff.ttf);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "DINNextLTPro-Condensed", Arial, sans-serif;
+}
+
+p {
+  margin-bottom: 0;
+}

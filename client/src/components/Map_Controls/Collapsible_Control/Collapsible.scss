@@ -1,0 +1,36 @@
+.collapsible-container {
+    display: flex;
+    flex-direction: row-reverse ;
+    align-items: center;
+
+    i {
+        width: 29px;
+        height: 29px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 15px;
+        cursor: pointer;
+        color: #333333;
+    }
+
+    .content {
+        display: none;
+        overflow: hidden;
+        width: 480px;
+        padding: 0px 10px;
+
+        .scale-container {
+            width: 120px ;
+        }
+      }
+}
+
+.active {
+    border-left: 1px solid #333333 ;
+}
+
+.mapboxgl-ctrl-scale {
+    background-color: transparent !important;
+    margin: 0 !important;
+}
